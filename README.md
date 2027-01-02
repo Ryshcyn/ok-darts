@@ -24,6 +24,13 @@
 
 ## 安装方式
 
+### ⭐ 推荐方式：通过 OK-WW 插件工坊一键下载安装
+
+最省心的方式是使用统一管理器 **[OK-WW 插件工坊 (`ok-plugin-workshop`)](https://github.com/Ryshcyn/ok-plugin-workshop)**：
+
+1. 按 [ok-plugin-workshop](https://github.com/Ryshcyn/ok-plugin-workshop) 说明安装插件工坊（支持在线插件商店、GitHub 代理加速、一键更新与侧边栏收纳）。
+2. 打开 OK-WW 左侧 **「插件工坊」→「插件商店」**，找到 **「飞镖自动对局」** 一键下载安装，重启 OK-WW 即生效；后续可直接在插件工坊内统一更新。
+
 ### 懒人方式：AI Agent 一键安装（Antigravity / Claude Code / Cursor / Codex 等）
 
 如果你正在使用任意桌面/终端 AI Agent，直接把下面这段提示词复制发给它，即可自动找目录、拉取最新 Release 并完成解压校验：
@@ -37,10 +44,9 @@
 5. 校验 manifest.json 完整后，提醒我重新启动 OK-WW 生效，并提醒游戏内需装备「金色稳定性最高飞镖」（其他飞镖未测试）。
 ```
 
-### 常规安装
+### 手动安装
 
-- **方式一（推荐）**：通过 [OK-WW 插件工坊 (`ok-plugin-workshop`)](https://github.com/Ryshcyn/ok-plugin-workshop) 在「插件商店」中一键下载安装与更新。
-- **方式二（手动安装）**：从 [Releases](https://github.com/Ryshcyn/ok-darts/releases) 下载 `ok-darts-<版本>.zip`，解压到 `OK-WW\data\apps\ok-ww\working\ok_import\ok_darts\`，重启 OK-WW 即可。
+- 从 [Releases](https://github.com/Ryshcyn/ok-darts/releases) 下载 `ok-darts-<版本>.zip`，解压到 `OK-WW\data\apps\ok-ww\working\ok_import\ok_darts\`，重启 OK-WW 即可。
 
 ## 构建与本地安装
 
